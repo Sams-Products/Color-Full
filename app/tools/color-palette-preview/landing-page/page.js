@@ -3,6 +3,7 @@ import InlineTagLink from '../../../components/InlineTagLink';
 import ToolBreadcrumbs from '../../../components/ToolBreadcrumbs';
 import LandingPreviewClient from './LandingPreviewClient';
 import PresetPaletteGrid from '../components/PresetPaletteGrid';
+import PresetContrastAudit from '../components/PresetContrastAudit';
 import { LANDING_PRESET_PALETTES } from '../constants';
 import { PALETTE_PREVIEW_BREADCRUMB_BASE } from '../../../../lib/breadcrumbSchema';
 import {
@@ -147,6 +148,17 @@ export default function LandingPreviewPage() {
             <PresetPaletteGrid
               presets={LANDING_PRESET_PALETTES}
               basePath="/tools/color-palette-preview/landing-page"
+            />
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Do the Landing Page Presets Pass Contrast?</h2>
+            <p className="leading-relaxed mb-5">
+              Each preset below is scored on the four colour pairs the landing page mockup actually draws: body copy on the page background, white headline and button text on the primary hero band, the label on the accent CTA button, and secondary-coloured feature icons against the background.
+            </p>
+            <PresetContrastAudit
+              presets={LANDING_PRESET_PALETTES}
+              labels={{ body: 'Body text on background', onPrimary: 'White text on hero', onAccent: 'CTA button label', secondaryUi: 'Feature icons (secondary)' }}
             />
           </section>
 

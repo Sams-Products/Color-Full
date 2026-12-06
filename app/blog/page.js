@@ -20,6 +20,7 @@ export const metadata = buildPageMetadata({
 
 // Card image: color palette (array of hex) per post — matches Theme & Color brand
 const CARD_PALETTES = {
+  'ui-framework-button-color-contrast': ['#0d6efd', '#2563eb', '#1976d2', '#ffc107', '#16a34a'],
   '60-30-10-color-rule': ['#f5f5f5', '#1e3a8a', '#ffd700', '#b2ac88', '#0066ff'],
   'color-palette-ideas-for-small-business': ['#1e3a8a', '#ffffff', '#d4af37', '#059669', '#6b7280'],
   'sunset-vibes': ['#f97316', '#ef4444', '#ec4899', '#8b5cf6'],
@@ -77,6 +78,14 @@ const CARD_PALETTES = {
 
 // Static blog posts data
 const staticPosts = [
+  {
+    _id: '50',
+    title: 'Do Bootstrap, Tailwind and Material UI Button Colors Pass WCAG? 22 Colors Tested',
+    slug: { current: 'ui-framework-button-color-contrast' },
+    excerpt:
+      'We scored the default button colors of Bootstrap 5.3, Tailwind CSS and Material UI with the WCAG formula. Only half pass with white text, and three barely make it.',
+    publishedAt: '2026-12-06',
+  },
   {
     _id: '60',
     title: 'Dark Mode Colors of 12 Popular Apps, Compared (Hex Codes + Contrast Ratios)',

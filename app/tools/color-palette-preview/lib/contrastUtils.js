@@ -26,10 +26,16 @@ export function getContrastRatio(color1, color2) {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-/** Prefer `preferred` on `background` when contrast is sufficient; otherwise use white. */
+/** Near-black used when neither the palette's text colour nor white is readable (e.g. light accents in dark themes). */
+const DARK_TEXT = '#0F172A';
+
+/**
+ * Prefer `preferred` on `background` when it reaches 4.5:1. Otherwise use whichever of `preferred`,
+ * `fallback` (white) and a near-black reads best, so a light accent in a dark palette gets dark text.
+ */
 export function pickReadableText(background, preferred, fallback = '#FFFFFF') {
-  const preferredContrast = getContrastRatio(background, preferred);
-  const fallbackContrast = getContrastRatio(background, fallback);
-  if (preferredContrast >= 4.5) return preferred;
-  return fallbackContrast > preferredContrast ? fallback : preferred;
+  if (getContrastRatio(background, preferred) >= 4.5) return preferred;
+  return [preferred, fallback, DARK_TEXT].reduce((best, candidate) =>
+    getContrastRatio(background, candidate) > getContrastRatio(background, best) ? candidate : best
+  );
 }

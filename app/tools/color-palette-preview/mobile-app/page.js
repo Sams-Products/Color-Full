@@ -3,6 +3,7 @@ import InlineTagLink from '../../../components/InlineTagLink';
 import ToolBreadcrumbs from '../../../components/ToolBreadcrumbs';
 import MobilePreviewClient from './MobilePreviewClient';
 import PresetPaletteGrid from '../components/PresetPaletteGrid';
+import PresetContrastAudit from '../components/PresetContrastAudit';
 import { MOBILE_PRESET_PALETTES } from '../constants';
 import { PALETTE_PREVIEW_BREADCRUMB_BASE } from '../../../../lib/breadcrumbSchema';
 import {
@@ -149,6 +150,17 @@ export default function MobilePreviewPage() {
             <PresetPaletteGrid
               presets={MOBILE_PRESET_PALETTES}
               basePath="/tools/color-palette-preview/mobile-app"
+            />
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Mobile App Presets: Contrast Scores</h2>
+            <p className="leading-relaxed mb-5">
+              Phone screens are small and often used outdoors, which makes contrast harder to get away with. Each preset is scored on the pairs the mobile mockup draws: list text on the screen background, white text on the primary header and buttons, the label on accent badges, and secondary-coloured icons against the background.
+            </p>
+            <PresetContrastAudit
+              presets={MOBILE_PRESET_PALETTES}
+              labels={{ body: 'List text on background', onPrimary: 'White text on header', onAccent: 'Accent badge label', secondaryUi: 'Icons (secondary)' }}
             />
           </section>
 

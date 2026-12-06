@@ -3,6 +3,7 @@ import InlineTagLink from '../../../components/InlineTagLink';
 import ToolBreadcrumbs from '../../../components/ToolBreadcrumbs';
 import DashboardPreviewClient from './DashboardPreviewClient';
 import PresetPaletteGrid from '../components/PresetPaletteGrid';
+import PresetContrastAudit from '../components/PresetContrastAudit';
 import { DASHBOARD_PRESET_PALETTES } from '../constants';
 import { PALETTE_PREVIEW_BREADCRUMB_BASE } from '../../../../lib/breadcrumbSchema';
 import {
@@ -163,6 +164,17 @@ export default function DashboardPreviewPage() {
             <PresetPaletteGrid
               presets={DASHBOARD_PRESET_PALETTES}
               basePath="/tools/color-palette-preview/dashboard"
+            />
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Contrast Check for the Dashboard Presets</h2>
+            <p className="leading-relaxed mb-5">
+              Dashboards are read for long stretches, so weak contrast costs more here than on a marketing page. Each preset is scored on the pairs the dashboard mockup uses: table and card text on the background, white text on primary sidebar and buttons, the label on accent highlights, and secondary-coloured chart bars against the background.
+            </p>
+            <PresetContrastAudit
+              presets={DASHBOARD_PRESET_PALETTES}
+              labels={{ body: 'Table & card text', onPrimary: 'White text on sidebar/buttons', onAccent: 'Accent highlight label', secondaryUi: 'Chart bars (secondary)' }}
             />
           </section>
 

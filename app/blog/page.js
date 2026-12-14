@@ -20,6 +20,7 @@ export const metadata = buildPageMetadata({
 
 // Card image: color palette (array of hex) per post — matches Theme & Color brand
 const CARD_PALETTES = {
+  'css-named-colors-contrast': ['#ff0000', '#808080', '#ffa500', '#008000', '#0000ff'],
   'ui-framework-button-color-contrast': ['#0d6efd', '#2563eb', '#1976d2', '#ffc107', '#16a34a'],
   '60-30-10-color-rule': ['#f5f5f5', '#1e3a8a', '#ffd700', '#b2ac88', '#0066ff'],
   'color-palette-ideas-for-small-business': ['#1e3a8a', '#ffffff', '#d4af37', '#059669', '#6b7280'],
@@ -78,6 +79,14 @@ const CARD_PALETTES = {
 
 // Static blog posts data
 const staticPosts = [
+  {
+    _id: '51',
+    title: 'Which CSS Named Colors Are Accessible? All 148 Tested for WCAG Contrast',
+    slug: { current: 'css-named-colors-contrast' },
+    excerpt:
+      'We scored every CSS color name as text on white and on a dark-mode background. Only 32 pass on white: plain red and gray do not, and no orange name passes at all.',
+    publishedAt: '2026-12-08',
+  },
   {
     _id: '50',
     title: 'Do Bootstrap, Tailwind and Material UI Button Colors Pass WCAG? 22 Colors Tested',

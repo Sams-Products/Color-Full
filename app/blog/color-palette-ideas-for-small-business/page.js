@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import InlineTagLink from '../../components/InlineTagLink';
 import ColorPaletteClient from '../[slug]/ColorPaletteClient';
+import PaletteChecks from './PaletteChecks';
 import ColorSwatch from '../[slug]/ColorSwatch';
 import BlogToolsCTA from '../components/BlogToolsCTA';
 import BlogToolsCTAInline from '../components/BlogToolsCTAInline';
@@ -111,8 +112,8 @@ export default function ColorPaletteIdeasForSmallBusinessPage() {
             </h1>
             <div className="flex items-center gap-x-4 gap-y-1 flex-wrap text-purple-100 text-sm">
               <AuthorByline />
-              <time dateTime="2026-02-08">
-                February 8, 2026
+              <time dateTime="2026-12-15">
+                Updated December 15, 2026
               </time>
               <span>•</span>
               <span>6 min read</span>
@@ -173,19 +174,27 @@ export default function ColorPaletteIdeasForSmallBusinessPage() {
                     Professional Services (consulting, legal, accounting)
                   </h3>
                   <p className="mb-4 leading-relaxed">
-                    Trust and clarity matter. Navy or slate blue with white and a warm accent like gold reads professional and premium. Use navy for headers and primary buttons, white for backgrounds, gold for accents or secondary CTAs. Keeps the palette tight and credible.
+                    Trust and clarity matter. Navy or slate blue with white and a warm accent like gold reads professional and premium. Use navy for headers and primary buttons, white for backgrounds, gold for accents or secondary CTAs with navy text on them. Keeps the palette tight and credible.
                   </p>
                   <div className="flex gap-4 mb-6 flex-wrap">
                     <ColorSwatch color="#1e3a8a" name="Navy" hexCode="#1e3a8a" />
                     <ColorSwatch color="#ffffff" name="White" hexCode="#ffffff" />
                     <ColorSwatch color="#d4af37" name="Gold" hexCode="#d4af37" />
                   </div>
+                  <PaletteChecks
+                    pairs={[
+                      { label: 'White text on a navy button', fg: '#ffffff', bg: '#1e3a8a', adjust: 'bg' },
+                      { label: 'Navy headings and links on white', fg: '#1e3a8a', bg: '#ffffff', adjust: 'fg' },
+                      { label: 'White text on a gold button', fg: '#ffffff', bg: '#d4af37', adjust: 'bg' },
+                      { label: 'Navy text on a gold button', fg: '#1e3a8a', bg: '#d4af37', adjust: 'fg' },
+                    ]}
+                  />
 
                   <h3 className="text-xl font-bold text-gray-900 dark:text-white mt-8 mb-4">
                     Local Services and Trades (contractors, cleaners, repair)
                   </h3>
                   <p className="mb-4 leading-relaxed">
-                    Approachable and reliable work well. Warm neutrals like soft tan or light gray with a muted green or teal feel grounded and friendly. Green or teal for CTAs and links; neutrals for background and body text. Avoid overly corporate or flashy palettes.
+                    Approachable and reliable work well. Warm neutrals like soft tan or light gray with a muted green or teal feel grounded and friendly. Green or teal for CTAs and links, but use the darker versions in the check below: the bright green and teal fall short of 4.5:1 for white button labels and for links. Neutrals for background and body text. Avoid overly corporate or flashy palettes.
                   </p>
                   <div className="flex gap-4 mb-6 flex-wrap">
                     <ColorSwatch color="#e8ddcf" name="Soft Tan" hexCode="#e8ddcf" />
@@ -193,36 +202,58 @@ export default function ColorPaletteIdeasForSmallBusinessPage() {
                     <ColorSwatch color="#059669" name="Green" hexCode="#059669" />
                     <ColorSwatch color="#0d9488" name="Teal" hexCode="#0d9488" />
                   </div>
+                  <PaletteChecks
+                    pairs={[
+                      { label: 'Green links on the light gray background', fg: '#059669', bg: '#f3f4f6', adjust: 'fg' },
+                      { label: 'White text on a green button', fg: '#ffffff', bg: '#059669', adjust: 'bg' },
+                      { label: 'White text on a teal button', fg: '#ffffff', bg: '#0d9488', adjust: 'bg' },
+                      { label: 'Dark body text (#1f2937) on soft tan', fg: '#1f2937', bg: '#e8ddcf', adjust: 'fg' },
+                    ]}
+                  />
 
                   <h3 className="text-xl font-bold text-gray-900 dark:text-white mt-8 mb-4">
                     Retail and E‑commerce
                   </h3>
                   <p className="mb-4 leading-relaxed">
-                    Product and audience drive the palette. Natural or organic brands often use greens, tans, and cream. Bold or youth-focused brands can use a strong primary like coral with white and dark gray for contrast. Pick one dominant hue and one or two neutrals so product imagery stays the focus.
+                    Product and audience drive the palette. Natural or organic brands often use greens, tans, and cream. Bold or youth-focused brands can use a strong primary like coral with white and dark gray for contrast; put dark gray text, not white, on coral buttons, as the check below shows. Pick one dominant hue and one or two neutrals so product imagery stays the focus.
                   </p>
                   <div className="flex gap-4 mb-6 flex-wrap">
                     <ColorSwatch color="#f97316" name="Coral" hexCode="#f97316" />
                     <ColorSwatch color="#ffffff" name="White" hexCode="#ffffff" />
                     <ColorSwatch color="#1f2937" name="Dark Gray" hexCode="#1f2937" />
                   </div>
+                  <PaletteChecks
+                    pairs={[
+                      { label: 'White text on a coral button', fg: '#ffffff', bg: '#f97316', adjust: 'bg' },
+                      { label: 'Dark gray text on a coral button', fg: '#1f2937', bg: '#f97316', adjust: 'fg' },
+                      { label: 'Coral links on white', fg: '#f97316', bg: '#ffffff', adjust: 'fg' },
+                    ]}
+                  />
 
                   <h3 className="text-xl font-bold text-gray-900 dark:text-white mt-8 mb-4">
                     Creative and Freelance (design, photography, copywriting)
                   </h3>
                   <p className="mb-4 leading-relaxed">
-                    Personality stands out. A distinctive combo—e.g. deep purple with cream and a bright cyan accent—signals creativity without feeling random. Keep one neutral for readability; use the accent sparingly for links and highlights so the work stays central.
+                    Personality stands out. A distinctive combo—e.g. deep purple with cream and a bright cyan accent—signals creativity without feeling random. Keep one neutral for readability; use the accent sparingly for highlights so the work stays central, and a darker cyan for links, because bright cyan text is hard to read on cream.
                   </p>
                   <div className="flex gap-4 mb-6 flex-wrap">
                     <ColorSwatch color="#6b21a8" name="Deep Purple" hexCode="#6b21a8" />
                     <ColorSwatch color="#fefce8" name="Cream" hexCode="#fefce8" />
                     <ColorSwatch color="#06b6d4" name="Cyan" hexCode="#06b6d4" />
                   </div>
+                  <PaletteChecks
+                    pairs={[
+                      { label: 'Deep purple text on cream', fg: '#6b21a8', bg: '#fefce8', adjust: 'fg' },
+                      { label: 'Cyan links on cream', fg: '#06b6d4', bg: '#fefce8', adjust: 'fg' },
+                      { label: 'White text on a deep purple button', fg: '#ffffff', bg: '#6b21a8', adjust: 'bg' },
+                    ]}
+                  />
 
                   <h3 className="text-xl font-bold text-gray-900 dark:text-white mt-8 mb-4">
                     Wellness and Health (studios, coaches, practitioners)
                   </h3>
                   <p className="mb-4 leading-relaxed">
-                    Calm and clean work well. Soft greens, lavenders, or warm whites with a single muted accent (e.g. sage) feel restful and professional. Avoid harsh contrasts; aim for a small business color palette that feels easy on the eye.
+                    Calm and clean work well. Soft greens, lavenders, or warm whites with a single muted accent (e.g. sage) feel restful and professional. Avoid harsh contrasts in large areas; aim for a small business color palette that feels easy on the eye. Keep these soft colors for backgrounds and shapes, and set text in a dark neutral, since sage text on a light background is too faint to read.
                   </p>
                   <div className="flex gap-4 mb-6 flex-wrap">
                     <ColorSwatch color="#86efac" name="Soft Green" hexCode="#86efac" />
@@ -230,6 +261,13 @@ export default function ColorPaletteIdeasForSmallBusinessPage() {
                     <ColorSwatch color="#fafaf9" name="Warm White" hexCode="#fafaf9" />
                     <ColorSwatch color="#87a96b" name="Sage" hexCode="#87a96b" />
                   </div>
+                  <PaletteChecks
+                    pairs={[
+                      { label: 'Sage text on warm white', fg: '#87a96b', bg: '#fafaf9', adjust: 'fg' },
+                      { label: 'Dark text (#1f2937) on soft green', fg: '#1f2937', bg: '#86efac', adjust: 'fg' },
+                      { label: 'Dark text (#1f2937) on lavender', fg: '#1f2937', bg: '#c4b5fd', adjust: 'fg' },
+                    ]}
+                  />
 
                   <h2 className="text-2xl font-bold text-gray-900 dark:text-white mt-8 mb-4">
                     How to Check Readability and Accessibility

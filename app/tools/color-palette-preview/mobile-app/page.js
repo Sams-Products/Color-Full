@@ -133,10 +133,10 @@ export default function MobilePreviewPage() {
                 dark themes of 12 popular apps, compared
               </InlineTagLink>{' '}
               and the{' '}
-              <InlineTagLink href="/blog/best-color-palette-tools-for-designers">
-                best color palette tools for designers
+              <InlineTagLink href="/blog/how-to-generate-color-palette-for-brand">
+                how to build a brand color palette
               </InlineTagLink>{' '}
-              roundup.
+              guide.
             </p>
           </section>
 

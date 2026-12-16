@@ -117,7 +117,6 @@ const CLUSTER_MAP = {
       '/blog/best-neutral-colors-pair-with-brand',
       '/blog/color-palette-ideas-for-small-business',
       '/blog/ecommerce-color-palettes-product-first-vs-brand-first',
-      '/blog/best-color-palette-tools-for-designers',
     ],
   },
 };

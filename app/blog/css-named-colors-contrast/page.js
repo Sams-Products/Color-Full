@@ -317,7 +317,9 @@ export default function CssNamedColorsContrastPage() {
               {gray.white.label}. darkgray ({darkgray.hex}) scores only {darkgray.white.label}, because it came from a
               different source list than gray and is actually the lighter of the two. For grey body or caption text on
               white, use dimgray ({dimgray.white.label}) or the custom value #767676, the lightest neutral grey that
-              still passes AA.
+              still passes AA. Our{' '}
+              <InlineTagLink href="/blog/accessible-gray-text-color">accessible gray text guide</InlineTagLink> lists
+              that limit for 21 light and dark backgrounds.
             </p>
             <p className={P}>
               <strong className={STRONG}>green and blue pass; orange never does.</strong> green ({green.white.label})

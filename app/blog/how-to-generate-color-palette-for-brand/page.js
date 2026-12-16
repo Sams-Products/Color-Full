@@ -9,6 +9,7 @@ import {
 } from '../../../lib/getBlogArticleSchema';
 import BlogBreadcrumbs from '../components/BlogBreadcrumbs';
 import AuthorByline from '../components/AuthorByline';
+import WorkedExample from './WorkedExample';
 
 export const metadata = buildPageMetadata({
   path: '/blog/how-to-generate-color-palette-for-brand',
@@ -132,6 +133,8 @@ export default function HowToGenerateColorPaletteForBrandPage() {
               <InlineTagLink href="/tools/color-palette-preview">color palette preview tool</InlineTagLink> to see all five roles on dashboard, landing page, and mobile mockups before handoff. Adjust if any combination fails contrast or feels off-brand.
             </p>
           </section>
+
+          <WorkedExample />
 
           <section className="mb-10 text-gray-600 dark:text-gray-400">
             <h2 className="text-xl font-bold mb-4 text-gray-900 dark:text-white">

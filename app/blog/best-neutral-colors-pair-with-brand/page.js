@@ -71,7 +71,7 @@ const faqSchema = {
       name: 'Which gray is safe for body text on white?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'For WCAG AA (4.5:1), use gray-600 or darker (e.g. #4b5563, #374151) for normal text on white. Lighter grays (#6b7280, #9ca3af) often fail. Always verify with a contrast checker.',
+        text: 'For WCAG AA (4.5:1) on white, gray-500 (#6b7280, 4.83:1) is the lightest Tailwind gray that passes, and only on white or gray-50: on a gray-100 (#f3f4f6) card it falls to 4.39:1. gray-600 (#4b5563, 7.55:1) or darker is the safe choice for body text, and gray-400 (#9ca3af) fails at 2.53:1. Always verify with a contrast checker.',
       },
     },
   ],
@@ -111,7 +111,7 @@ export default function BestNeutralColorsPairWithBrandPage() {
             </h1>
             <div className="flex items-center gap-x-4 gap-y-1 flex-wrap text-purple-100 text-sm">
               <AuthorByline />
-              <time dateTime="2026-03-15">March 15, 2026</time>
+              <time dateTime="2026-12-15">Updated December 15, 2026</time>
               <span>•</span>
               <span>5 min read</span>
             </div>
@@ -170,7 +170,7 @@ export default function BestNeutralColorsPairWithBrandPage() {
                     Grays That Pass Contrast for Text
                   </h2>
                   <p className="mb-4 leading-relaxed">
-                    For body text on white or light backgrounds, you need enough contrast (WCAG AA: 4.5:1 for normal text). Light grays (#9ca3af, #6b7280) on white often fail. Use darker grays for text—e.g. #4b5563 (gray-600), #374151 (gray-700), or #1f2937 (gray-800). Reserve light gray for borders, placeholders, or captions only. Always verify with an <InlineTagLink href="/tools/contrast-checker">accessibility contrast checker</InlineTagLink>.
+                    For body text on white or light backgrounds, you need enough contrast (WCAG AA: 4.5:1 for normal text). Light gray #9ca3af (gray-400) fails on white at 2.53:1. #6b7280 (gray-500) passes on pure white at 4.83:1 but drops to 4.39:1 on a #f3f4f6 card, so it is a risky choice for small text. Use darker grays for body text—e.g. #4b5563 (gray-600, 7.55:1), #374151 (gray-700), or #1f2937 (gray-800)—and keep light gray for borders and decoration. The lightest neutral gray that still passes on white is #767676; our <InlineTagLink href="/blog/accessible-gray-text-color">accessible gray text guide</InlineTagLink> lists the limit for 21 light and dark backgrounds. Always verify your own pairs with an <InlineTagLink href="/tools/contrast-checker">accessibility contrast checker</InlineTagLink>.
                   </p>
                   <p className="mb-2 text-sm font-medium text-gray-600 dark:text-gray-400">Safe text-on-white (dark grays):</p>
                   <div className="flex gap-4 mb-4 flex-wrap">
@@ -267,7 +267,7 @@ export default function BestNeutralColorsPairWithBrandPage() {
                         Which gray is safe for body text on white?
                       </h3>
                       <p className="leading-relaxed">
-                        For WCAG AA (4.5:1), use gray-600 or darker (e.g. #4b5563, #374151) for normal text on white. Lighter grays (#6b7280, #9ca3af) often fail. Always verify with a contrast checker.
+                        For WCAG AA (4.5:1) on white, gray-500 (#6b7280, 4.83:1) is the lightest Tailwind gray that passes, and only on white or gray-50: on a gray-100 (#f3f4f6) card it falls to 4.39:1. gray-600 (#4b5563, 7.55:1) or darker is the safe choice for body text, and gray-400 (#9ca3af) fails at 2.53:1. Always verify with a contrast checker.
                       </p>
                     </div>
                   </div>

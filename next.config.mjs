@@ -233,6 +233,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/blog/best-color-palette-tools-for-designers',
+        destination: '/tools',
+        permanent: true,
+      },
+      {
         source: '/use-cases/colors-for-branding-and-logos',
         destination: '/blog/how-to-generate-color-palette-for-brand',
         permanent: true,

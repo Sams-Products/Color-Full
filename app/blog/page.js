@@ -20,6 +20,7 @@ export const metadata = buildPageMetadata({
 
 // Card image: color palette (array of hex) per post — matches Theme & Color brand
 const CARD_PALETTES = {
+  'accessible-gray-text-color': ['#767676', '#949494', '#595959', '#f3f4f6', '#121212'],
   'css-named-colors-contrast': ['#ff0000', '#808080', '#ffa500', '#008000', '#0000ff'],
   'ui-framework-button-color-contrast': ['#0d6efd', '#2563eb', '#1976d2', '#ffc107', '#16a34a'],
   '60-30-10-color-rule': ['#f5f5f5', '#1e3a8a', '#ffd700', '#b2ac88', '#0066ff'],
@@ -62,7 +63,6 @@ const CARD_PALETTES = {
   'sage-green-hex-code': ['#b2ac88', '#e2725b', '#fffdd0', '#36454f', '#87a96b'],
   'terracotta-hex-code': ['#e2725b', '#b2ac88', '#fffdd0', '#000080', '#9e9e9e'],
   'how-to-generate-color-palette-for-brand': ['#1e3a8a', '#f59e0b', '#f8fafc', '#0f766e', '#334155'],
-  'best-color-palette-tools-for-designers': ['#7c3aed', '#ec4899', '#f97316', '#22c55e', '#0ea5e9'],
   'best-neutral-colors-pair-with-brand': ['#1c1917', '#57534e', '#a8a29e', '#e7e5e4', '#fafaf9'],
   'ecommerce-color-palettes-product-first-vs-brand-first': ['#2563eb', '#0ea5e9', '#f59e0b', '#ef4444', '#111827'],
   'accessible-dark-mode-color-palette': ['#0a0a0a', '#171717', '#3f3f46', '#e4e4e7', '#818cf8'],
@@ -79,6 +79,14 @@ const CARD_PALETTES = {
 
 // Static blog posts data
 const staticPosts = [
+  {
+    _id: '52',
+    title: 'The Lightest Gray Text That Passes WCAG: Exact Hex Values for 21 Backgrounds',
+    slug: { current: 'accessible-gray-text-color' },
+    excerpt:
+      'On white, #767676 is the lightest gray that passes WCAG AA. We found the limit for 21 light and dark backgrounds and show why Tailwind gray-500 fails on gray-100 and Bootstrap .text-secondary fails in dark mode.',
+    publishedAt: '2026-12-15',
+  },
   {
     _id: '51',
     title: 'Which CSS Named Colors Are Accessible? All 148 Tested for WCAG Contrast',
@@ -204,13 +212,6 @@ const staticPosts = [
     slug: { current: 'how-to-generate-color-palette-for-brand' },
     excerpt:
       'Steps and factors for generating a brand color palette: what influences brand colors, common mistakes, and tools for keeping palettes consistent.',
-  },
-  {
-    _id: '4',
-    title: 'Best Color Palette Tools for Designers',
-    slug: { current: 'best-color-palette-tools-for-designers' },
-    excerpt:
-      'What to look for in a palette generator for UI, web and brand work, and how to fit palette tools into a real design workflow.',
   },
   {
     _id: '8',
